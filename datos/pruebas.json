@@ -1,0 +1,49 @@
+{
+    "tests": [
+        {
+            "subjectId": "BAIN085",
+            "subjectName": "Física: Ondas y Electromagnetismo",
+            "testDate": "2025-09-01 08:10:00"
+        },
+        {
+            "subjectId": "BAIN085",
+            "subjectName": "Física: Ondas y Electromagnetismo",
+            "testDate": "2025-10-23 17:30:00"
+        },
+        {
+            "subjectId": "INFO090-17",
+            "subjectName": "Programación Orientada a Objetos",
+            "testDate": "2025-09-25 11:30:00"
+        },
+        {
+            "subjectId": "INFO090-17",
+            "subjectName": "Programación Orientada a Objetos",
+            "testDate": "2025-10-30 11:30:00"
+        },
+        {
+            "subjectId": "INFO090-17",
+            "subjectName": "Programación Orientada a Objetos",
+            "testDate": "2025-11-27 11:30:00"
+        },
+        {
+            "subjectId": "INFO104-17",
+            "subjectName": "Taller de Construcción de Software",
+            "testDate": "2025-09-10 14:10:00"
+        },
+        {
+            "subjectId": "INFO104-17",
+            "subjectName": "Taller de Construcción de Software",
+            "testDate": "2025-10-08 14:10:00"
+        },
+        {
+            "subjectId": "INFO104-17",
+            "subjectName": "Taller de Construcción de Software",
+            "testDate": "2025-11-12 14:10:00"
+        },
+        {
+            "subjectId": "INFO104-17",
+            "subjectName": "Taller de Construcción de Software",
+            "testDate": "2025-12-03 14:10:00"
+        }
+    ]
+}

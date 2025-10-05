@@ -1,0 +1,19 @@
+body {
+    font-size: large;
+} 
+
+#contenedor-pruebas {
+    align-items: center; 
+    border: solid black 2px; 
+    margin: 50px 20% 50px 20%;
+    padding: 20px;
+}
+
+.prueba {
+    display: flex;
+    justify-content: space-between;
+}
+
+.por-expirar {
+    color: rgb(180, 0, 0);
+}
